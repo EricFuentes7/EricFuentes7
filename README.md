@@ -1,6 +1,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=EricFuentes7&label=Visitas%20al%20perfil&color=blue&style=plastic)
 ![imagen1](./lol.png)
 
+
 <div align="left" style="
   width: 100%;
   background: linear-gradient(to bottom, #f0f8ff, #dbe9f4);
