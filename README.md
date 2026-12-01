@@ -1,6 +1,5 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=EricFuentes7&label=Visitas%20al%20perfil&color=blue&style=plastic)
-![imagen1](./lol.png)
-
+![Perfil](./perfil-vista-aero.svg)
 
 <div align="left" style="
   width: 100%;
