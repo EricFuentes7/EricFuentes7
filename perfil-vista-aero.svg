@@ -4,7 +4,7 @@
      xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
      width="2048" height="1455" viewBox="0 0 2048 1455"
      role="img" aria-labelledby="titulo descripcion">
-  <title id="titulo">Eric Fuentes · Perfil con estética Windows Vista</title>
+  <title id="titulo">Perfil</title>
   <desc id="descripcion">Ventanas con información sobre Eric Fuentes, lenguajes y una galería, acompañadas del rótulo Estadísticas.</desc>
 
   <!-- Edita el contenido de los elementos text y tspan. Cada párrafo ocupa una línea.
@@ -169,8 +169,8 @@
     <text class="pestana" transform="translate(350 152) scale(.938 1)">Lenguajes</text>
 
     <g class="contenido" transform="translate(114 0) scale(.927 1)">
-      <text id="presentacion" y="253">Me llamo <tspan class="negrita">Eric Fuentes</tspan>, tengo 17 años y actualmente estoy estudiando <tspan class="negrita">Desarrollo de Aplicaciones Web (DAW)</tspan>.</text>
-      <text id="intereses" y="318">Me apasiona el mundo del desarrollo, aprender nuevas tecnologías y mejorar cada día en programación front-end y back-end.</text>
+      <text id="presentacion" y="253">Me llamo <tspan class="negrita">Eric Fuentes</tspan>, tengo 19 años y actualmente estoy estudiando <tspan class="negrita">Desarrollo de Aplicaciones Web (DAW)</tspan>.</text>
+      <text id="intereses" y="318">Me apasiona el mundo del desarrollo, aprender cosas nuevas del mundo actual, sea tecnología o un tema relacionado.</text>
     </g>
     <text class="boton" transform="translate(1696 441) scale(.97 1)">OK</text>
     <text class="boton" transform="translate(1880 441) scale(.96 1)">Cancel</text>
@@ -212,11 +212,11 @@
 
     <text id="encabezado-lenguajes" class="contenido negrita" transform="translate(114 766) scale(.925 1)">Lenguajes que conozco y estudio:</text>
     <g id="lista-lenguajes" class="contenido" transform="translate(185 0) scale(.928 1)">
-      <text y="829">• <tspan class="negrita">HTML</tspan> — Nivel: Intermedio</text>
-      <text y="865">• <tspan class="negrita">CSS</tspan> — Nivel: Intermedio</text>
-      <text y="901">• <tspan class="negrita">C#</tspan> — Nivel: Principiante (actualmente estudiando)</text>
-      <text y="937">• <tspan class="negrita">C++</tspan> — Nivel: Principiante (actualmente estudiando)</text>
-      <text y="974">• <tspan class="negrita">PHP</tspan> — Nivel: Principiante (actualmente estudiando)</text>
+      <text y="829">• <tspan class="negrita">HTML</tspan> — Nivel: Alto</text>
+      <text y="865">• <tspan class="negrita">CSS</tspan> — Nivel: Alto</text>
+      <text y="901">• <tspan class="negrita">C#</tspan> — Nivel: Medio (actualmente estudiando)</text>
+      <text y="937">• <tspan class="negrita">C++</tspan> — Nivel: Medio (actualmente estudiando)</text>
+      <text y="974">• <tspan class="negrita">PHP</tspan> — Nivel: Medio (actualmente estudiando)</text>
     </g>
     <text class="boton" transform="translate(985 1094) scale(.97 1)">OK</text>
     <text class="boton" transform="translate(1165 1094) scale(.96 1)">Cancel</text>
