@@ -14,7 +14,7 @@
   <table style="width: 100%; border-collapse: collapse;">
     <tr>
       <td style="width: 65%; padding: 0; border: 1px solid #a0c4ff; border-radius: 8px; background: #ffffff;">
-        <img src="https://github-readme-stats.vercel.app/api?username=EricFuentes7&show_icons=true&title_color=003366&icon_color=0059b3&text_color=000000&bg_color=ffffff&hide_border=true" 
+        <img src="./profile/stats.svg"
              alt="GitHub stats" style="width:100%; display:block;" />
       </td>
       <td style="width: 35%; padding: 0; border: 1px solid #a0c4ff; border-radius: 8px; background: #ffffff;">
